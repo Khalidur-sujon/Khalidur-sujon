@@ -1,80 +1,61 @@
-<h1 align="center">Hi 👋, I'm Khalidur Rahman Sujon</h1>
+<h1 align="center">Hey, I'm Khalidur Rahman Sujon 👋</h1>
 
 <p align="center">
-  <strong>Software Engineer • React • Next.js • Frontend Architecture</strong>
+  <strong>Software Engineer • Frontend Architecture • Full-Stack Systems</strong>
 </p>
 
 <p align="center">
-Building scalable frontend systems for enterprise applications.
+  4+ years of crafting scalable web interfaces. Now diving deep into backend architecture and distributed systems.
 </p>
 
 ---
 
-## 👨‍💻 About Me
+### 👨‍💻 A Bit About Me
 
-Software Engineer with 4 years of experience building React and Next.js applications for ERP, ride-sharing, and e-commerce platforms.
+Over the last four years, I've spent most of my time building complex frontend systems for ERP, ride-sharing, and e-commerce platforms using **React, Next.js, and TypeScript**. 
 
-My work focuses on designing modular frontend architecture, building workflow-driven applications, improving performance, and creating maintainable systems that scale as products evolve. I enjoy turning complex business requirements into simple, reliable user experiences through thoughtful engineering.
+But lately, my curiosity has pulled me behind the scenes. While UI architecture and frontend performance remain my core strengths, I'm actively expanding into **Backend and Full-Stack Engineering** — working with **Node.js, NestJS, PostgreSQL, Redis, Docker & CI/CD**. My long-term goal is to grow into a **Solutions Architect** who can design and own systems end-to-end, from database indexing all the way to the user's screen.
 
----
-
-## 🚀 What I Work On
-
-- 🏗️ Frontend architecture and scalable application design
-- 🔐 Role-Based Access Control (RBAC) and workflow-driven systems
-- ⚡ Performance optimization (Core Web Vitals, SSR, CSR, caching)
-- 🧩 Reusable component architecture and maintainable codebases
-- 📊 Enterprise dashboards and business applications
-- 🤝 Cross-functional product development
+I like thinking about how things fail before writing code whether that's handling race conditions, optimizing slow queries, or keeping state predictable under heavy load.
 
 ---
 
-## 🚀 Current Focus
+### 🔭 What I'm Focusing On Right Now
 
-- Designing scalable frontend architecture
-- Optimizing React and Next.js applications
-- Building reusable component systems
-- Creating maintainable frontend applications for enterprise products
-
----
-
-## 💡 Engineering Principles
-
-- Keep components simple, reusable, and easy to extend.
-- Design for maintainability before adding complexity.
-- Optimize performance based on measurement, not assumptions.
-- Write code that makes future changes easier, not harder.
-- Prioritize user experience without sacrificing code quality.
+- **Backend & System Design:** Building fault-tolerant APIs, exploring database indexing strategies (B-Tree, GIN), caching layers, and rate-limiting patterns.
+- **End-to-End Product Engineering:** Working on **SnagDrop**, a digital voucher and deal redemption platform built with NestJS, PostgreSQL, Docker, and Next.js.
+- **Frontend Architecture:** Designing modular component systems, Role-Based Access Control (RBAC), and keeping Core Web Vitals green on data-heavy enterprise apps.
+- **Writing & Sharing:** Documenting real-world engineering lessons on LinkedIn.
 
 ---
 
-## 🛠️ Tech Stack
+### 🧠 How I Approach Engineering
 
+- **Failure-first mindset:** Edge cases, concurrency issues, and bottlenecks aren't afterthoughts; they shape the design from day one.
+- **Measure before optimizing:** Whether it's a React re-render or a slow SQL query, let profiling guide the fix, not guesswork.
+- **Keep it maintainable:** Code is read way more often than it's written. Simple, decoupled modules always beat clever abstractions.
+- **Own the whole picture:** Understanding how the backend stores and serves data makes you a much better frontend engineer (and vice versa).
+
+---
+
+### 🛠️ Tools & Technologies
+
+**Frontend & UI**
 <p align="left">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css,vite,webpack,jest,git" />
-
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css,vite,webpack,jest" />
 </p>
 
----
-
-## 🤝 Connect
-
-- 📍 Dhaka, Bangladesh
-- 📧 **khalidur.sujon@gmail.com**
-- 💼 Open to remote Frontend Engineer opportunities
-
+**Backend, Database, DevOps & CI/CD**
 <p align="left">
-
-<a href="https://github.com/Khalidur-sujon" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/khalidur-rahman-bbb274222/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,postgres,redis,docker,githubactions,gitlab,git,linux" />
 </p>
 
 ---
 
+### 🤝 Let's Connect
+
+I'm based in **Dhaka, Bangladesh**, and currently open to **Frontend, Full-Stack, or Backend Software Engineer** roles. I am available **on-site/hybrid in Dhaka**, and **remote** for opportunities outside Dhaka or globally.
+
+- 📧 **Email:** khalidur.sujon@gmail.com
+- 💼 **LinkedIn:** [Khalidur Rahman](https://www.linkedin.com/in/khalidur-rahman-bbb274222/)
+- 🐙 **GitHub:** [@Khalidur-sujon](https://github.com/Khalidur-sujon)
